@@ -96,6 +96,8 @@ figcaption button:hover { background: var(--ink); color: #fff; }
 dt { color: var(--muted); margin-bottom: .5rem; }
 dd { font-size: 1.4rem; font-weight: 600; line-height: 1.45; }
 
+.schools { display: grid; gap: 1.75rem; }
+
 .certs { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 2.5rem; margin-top: 2rem; }
 .certs img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
 .certs h3 { margin-top: 1.25rem; }
